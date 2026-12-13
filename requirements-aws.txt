@@ -1,0 +1,3 @@
+# Optional: partitioned S3 upload of a session's data
+-r requirements.txt
+boto3>=1.34

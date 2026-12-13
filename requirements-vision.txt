@@ -1,0 +1,5 @@
+# Optional: webcam sensing (blink rate, PERCLOS, EAR, head motion).
+# Pinned on purpose: mediapipe >= 0.10.22 removed the legacy `mp.solutions` API this project uses.
+# mediapipe pulls in its own OpenCV (opencv-contrib-python) and numpy<2, so do NOT also install opencv-python.
+-r requirements.txt
+mediapipe==0.10.21
