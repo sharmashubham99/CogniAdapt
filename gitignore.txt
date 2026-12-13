@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+export_*.csv
+cogniadapt_export*.csv
+.DS_Store
+.idea/
+.vscode/
